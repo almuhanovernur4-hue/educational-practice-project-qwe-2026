@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Task Manager</h1>
+
+<div class="form-container">
+
+    <input type="text" id="title" placeholder="Task Title">
+
+    <textarea id="description" placeholder="Task Description"></textarea>
+
+    <select id="priority">
+        <option value="High">High Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="Low">Low Priority</option>
+    </select>
+
+    <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+    </select>
+
+    <input type="date" id="dueDate">
+
+    <button onclick="addTask()">Add Task</button>
+
+</div>
+
+<br>
+
+<input type="text" id="search" placeholder="Search task..." onkeyup="searchTasks()">
+
+<select id="filterPriority" onchange="filterTasks()">
+    <option value="All">All Priorities</option>
+    <option value="High">High</option>
+    <option value="Medium">Medium</option>
+    <option value="Low">Low</option>
+</select>
+
+<select id="filterStatus" onchange="filterTasks()">
+    <option value="All">All Statuses</option>
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+</select>
+
+<table>
+    <thead>
+    <tr>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Priority</th>
+        <th>Status</th>
+        <th>Due Date</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+
+    <tbody id="taskTable">
+
+    </tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>

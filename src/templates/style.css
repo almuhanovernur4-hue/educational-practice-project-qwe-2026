@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea,
+select,
+button {
+    padding: 10px;
+}
+
+button {
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.high {
+    background-color: #ffcccc;
+}
+
+.medium {
+    background-color: #fff2cc;
+}
+
+.low {
+    background-color: #d9ead3;
+}
+.high {
+    background-color: #ffb3b3;
+}
+
+.medium {
+    background-color: #fff2a8;
+}
+
+.low {
+    background-color: #c8f7c5;
+}
