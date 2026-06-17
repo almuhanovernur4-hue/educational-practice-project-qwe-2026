@@ -24,18 +24,15 @@ Project topic: Task Manager
 
 ## Project Description
 
-Briefly describe your project here.
+This project is a lightweight, responsive web-based Task Manager designed to help users efficiently organize daily activities, track deadlines, and filter tasks by priority or status. Built using a pure client-side architecture with HTML, CSS, and JavaScript, the application ensures seamless data persistence directly within the user's browser using localStorage without requiring a complex backend setup.
 
 ## How to Run
 
-```bash
-pip install -r requirements.txt
-python src/main.py
-```
+open index.html
 
 ## Demo Video
 
-Paste demo video link here.
+https://www.youtube.com/watch?v=RQ3OHq-HsSQ
 
 ## Report
 
